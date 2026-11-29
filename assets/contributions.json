@@ -1,41 +1,6 @@
 {
   "days": [
     {
-      "date": "2025-11-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "level": 0
-    },
-    {
       "date": "2025-11-30",
       "count": 3,
       "level": 3
@@ -1852,14 +1817,19 @@
     },
     {
       "date": "2026-11-28",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-11-29",
       "count": 0,
       "level": 0
     }
   ],
-  "total": 195,
+  "total": 196,
   "current_streak": 0,
   "longest_streak": 145,
-  "busiest_weekday": "Wednesday",
-  "generated_at": "2026-11-28T13:57:30.341571Z",
+  "busiest_weekday": "Saturday",
+  "generated_at": "2026-11-29T13:59:33.058509Z",
   "username": "rayho30"
 }
