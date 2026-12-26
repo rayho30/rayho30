@@ -1849,12 +1849,17 @@
       "date": "2026-12-25",
       "count": 2,
       "level": 2
+    },
+    {
+      "date": "2026-12-26",
+      "count": 0,
+      "level": 0
     }
   ],
   "total": 208,
-  "current_streak": 10,
+  "current_streak": 0,
   "longest_streak": 145,
   "busiest_weekday": "Saturday",
-  "generated_at": "2026-12-25T11:58:38.339731Z",
+  "generated_at": "2026-12-26T11:29:50.516498Z",
   "username": "rayho30"
 }
